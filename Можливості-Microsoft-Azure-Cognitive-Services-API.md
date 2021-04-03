@@ -28,3 +28,7 @@ Microsoft Azure Cognitive Services Read API надає можливість дл
 ## Обмеження використання API
 * Безкоштовна версія API дозволяє 20 запитів на хвилину
 * Безкоштовна версія API дозволяє обробити PDF файл лише на дві сторінки
+
+## Приклади використання
+
+Приклади викоритання Microsoft Azure Cognitive Services Read API знаходяться у теці examples.
