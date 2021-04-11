@@ -42,4 +42,6 @@
 ### Карти хеш-карт: 
 у Python картки хеш-систем є такими ж, як і словники
 
-![](https://d1jnx9ba8s6j9r.cloudfront.net/blog/wp-content/uploads/2019/10/TreeStructure-Data-Structures-in-Python-Edureka1.png)
+### Як обрати структуру даних?
+
+![](https://miro.medium.com/max/5190/1*EB8wVXdkvp7vlnd0iTWNZg.jpeg)
