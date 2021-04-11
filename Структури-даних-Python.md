@@ -45,3 +45,5 @@
 ### Як обрати структуру даних?
 
 ![](https://miro.medium.com/max/5190/1*EB8wVXdkvp7vlnd0iTWNZg.jpeg)
+
+![](https://www.hellocodeclub.com/wp-content/uploads/2020/05/diagram-data-structure-6-300x300-1.png)
