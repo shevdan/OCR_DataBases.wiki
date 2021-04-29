@@ -27,4 +27,4 @@
 - ### handler(): 
   переглядає кожен файл у директорії, надсилає запит до API для розпізнавання тексту, отримує розпізнаний текст і зберігає його у файлі
 
-![ocr](https://images.app.goo.gl/4q9KadrUywHkzHjV9)
+![ocr](https://dhwwtar19mmjy.apowersoft.info/apowercom/wp-content/uploads/2017/06/ocr-software.jpg.webp)
