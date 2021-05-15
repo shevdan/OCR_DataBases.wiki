@@ -24,4 +24,4 @@
 5. Домашнє завдання, етап №5.
 * [Аналіз отриманих результатів](https://github.com/shevdan/OCR_DataBases/wiki/Аналіз-отриманих-результатів)
 * [Документація]()
-* [Висновки]()
+* [Висновки](https://github.com/shevdan/OCR_DataBases/wiki/Висновки)
