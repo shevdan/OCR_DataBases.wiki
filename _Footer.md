@@ -11,7 +11,7 @@
 * [Структури даних](https://github.com/shevdan/TextRecognition/wiki/%D0%A1%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B8-%D0%B4%D0%B0%D0%BD%D0%B8%D1%85-Python)
 
 3. Домашнє завдання, етап №3.
-* [Абстрактні типи даних](https://github.com/shevdan/OCR_DataBases/wiki/OCR-ADT)
+* [Абстрактні типи даних](https://github.com/shevdan/OCR_DataBases/wiki/Абстрактні-типи-даних-(ADT))
 * [Приклади роботи](https://github.com/shevdan/OCR_DataBases/tree/main/examples)
 * [Діаграми класу для реалізації ADT](https://github.com/shevdan/OCR_DataBases/wiki/Діаграма-класу-для-реалізації-ADT)
 * [Діаграми для структур даних](https://github.com/shevdan/OCR_DataBases/wiki/Діаграми-для-структур-даних)
