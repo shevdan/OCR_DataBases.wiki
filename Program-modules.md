@@ -36,7 +36,7 @@ It consists of 1 class - ImageAugment().
 
 ### data_adt.py
 Module that implements ADT for operating with files and expanding data needed for ML.
-You can find details about this module here
+You can find details about this module [here](https://github.com/shevdan/OCR_DataBases/wiki/Абстрактні-типи-даних-(ADT))
 
 ### convert_csv.py
 Module that enables processing csv files that contain images to be converted to images.
