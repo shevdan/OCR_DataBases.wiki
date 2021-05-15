@@ -18,6 +18,7 @@
 
 4. Домашнє завдання, етап №4.
 * [Накопичені дані](https://github.com/shevdan/OCR_DataBases/wiki/Накопичені-дані)
+* [Бази](https://github.com/shevdan/OCR_DataBases/tree/main/data)
 * [Результати обчислювальних експериментів](https://github.com/shevdan/OCR_DataBases/wiki/Результати-обчислювальних-експериментів)
 
 5. Домашнє завдання, етап №5.
